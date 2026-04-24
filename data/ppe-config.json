@@ -1,0 +1,64 @@
+{
+  "projectTitle": "消毒供应中心个人防护用品穿脱训练",
+  "slogan": "规范穿脱、阻断暴露、守护安全",
+  "items": [
+    {
+      "id": "cap",
+      "name": "圆帽",
+      "protectionPart": "头发、头皮及耳周区域",
+      "purpose": "减少头发、皮屑对工作环境和无菌物品的污染，也降低污染物附着于头发后带出工作区的风险。",
+      "wearNotes": "佩戴时应覆盖全部头发，长发和耳旁碎发全部收入帽内，帽缘贴合但不压迫。"
+    },
+    {
+      "id": "mask",
+      "name": "医用外科口罩",
+      "protectionPart": "口、鼻、下颌及呼吸道入口",
+      "purpose": "阻隔飞沫和部分喷溅，减少呼吸道暴露和工作过程中的交叉污染。",
+      "wearNotes": "口罩应遮盖口鼻和下颌，压紧鼻夹，检查两侧贴合，佩戴后避免触摸口罩外侧。"
+    },
+    {
+      "id": "shield",
+      "name": "防护面屏",
+      "protectionPart": "眼部、面部和口鼻前方区域",
+      "purpose": "阻挡清洗、回收、处置器械时可能产生的液体喷溅和污染颗粒。",
+      "wearNotes": "面屏应覆盖眼、鼻、口到下颌区域，从头带处调整固定，避免压出口罩缝隙。"
+    },
+    {
+      "id": "gloves",
+      "name": "防护手套",
+      "protectionPart": "双手和腕部",
+      "purpose": "减少手部直接接触污染器械、污染液体和环境表面的机会。",
+      "wearNotes": "手套应覆盖隔离衣袖口，佩戴前检查破损，操作中避免触碰面部和清洁物品。"
+    },
+    {
+      "id": "gown",
+      "name": "隔离衣",
+      "protectionPart": "躯干、上肢和工作服外层",
+      "purpose": "阻隔污染液体和污染物接触工作服及皮肤，降低职业暴露风险。",
+      "wearNotes": "穿戴时污染面向外，领口、袖口和腰带固定到位，袖口应被手套覆盖。"
+    },
+    {
+      "id": "shoes",
+      "name": "专用鞋",
+      "protectionPart": "足部及鞋底接触区域",
+      "purpose": "用于工作区分区管理，减少污染物通过鞋底跨区传播。",
+      "wearNotes": "进入工作区前更换专用鞋，确认鞋面干燥、无破损、防滑，离开时按分区要求更换。"
+    }
+  ],
+  "wearSequence": ["shoes", "cap", "mask", "gown", "shield", "gloves"],
+  "removeSequence": ["gloves", "shield", "gown", "mask", "cap", "shoes"],
+  "removeSafetyTips": {
+    "gloves": "脱手套时只接触手套内侧，避免污染面触碰皮肤。",
+    "shield": "摘面屏时从头带或侧方取下，避免接触面屏前方污染面。",
+    "gown": "脱隔离衣时由内向外卷脱，将污染面包裹在内。",
+    "mask": "摘口罩时先解下方系带，再解上方系带，不触碰口罩外侧。",
+    "cap": "摘圆帽时从后向前取下，避免头发或帽外侧污染手部。",
+    "shoes": "更换专用鞋时注意站位分区，避免将污染区鞋底带入清洁区。"
+  },
+  "scoreRules": {
+    "excellentScore": 90,
+    "passScore": 80,
+    "timeTargetSeconds": 180,
+    "maxTimePenalty": 15
+  }
+}
